@@ -1,0 +1,6 @@
+{
+  "name": "SIMAPE PJOK – Rekap dan Penyesuaian Nilai Rapor",
+  "description": "Aplikasi profesional untuk guru PJOK dalam merekapitulasi, menganalisis, menghitung pengaruh kehadiran, dan menyelaraskan nilai TP1–TP4 terhadap nilai rapor secara transparan dan akurat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
